@@ -1,0 +1,121 @@
+#root {
+  max-width: 100vw;
+  margin: 0 auto;
+  /* padding: 2rem; */
+  /* text-align: center; */
+}
+
+.cv-container {
+  max-width: 100vw;
+  display: grid;
+  grid-template-columns: 1fr 4fr;
+  gap: 4px;
+  border: 1px solid white;
+  overflow: auto;
+}
+
+.cv-header {
+  grid-column: 1 / 3;
+  border: 1px solid white;
+}
+
+form {
+  /* display: inline-block; */
+  /* Form outline */
+  /* padding: 1em;
+  border: 1px solid #cccccc;
+  border-radius: 1em; */
+}
+
+p + p {
+  /* margin-top: 1em; */
+}
+
+label {
+  /* display: inline-block; */
+  text-align: right;
+}
+
+input,
+textarea {
+  /* To make sure that all text fields have the same font settings
+     By default, text areas have a monospace font */
+  font: 1em sans-serif;
+  /* Uniform text field size */
+  max-width: 180px;
+  box-sizing: border-box;
+  /* Match form field borders */
+  border: 1px solid #999999;
+}
+
+input:hover,
+textarea:hover {
+  /* Set the outline width and style */
+  outline-style: solid;
+  /* To give a little highlight on active elements */
+  outline-color: rgb(222, 14, 14);
+}
+
+input:focus,
+textarea:focus {
+  /* Set the outline width and style */
+  outline-style: solid;
+  /* To give a little highlight on active elements */
+  outline-color: rgb(222, 14, 14);
+}
+
+textarea {
+  /* Align multiline text fields with their labels */
+  vertical-align: top;
+  /* Provide space to type some text */
+  height: 5em;
+}
+
+.cv-sidebar {
+  grid-row: 2 / 4;
+  min-width: 220px;
+  max-width: 220px;
+  min-height: 100vh;
+  border: 1px solid white;
+}
+
+.cv-content {
+  border: 1px solid white;
+  padding-top: 10px;
+  padding-left: 10px;
+}
+
+.page {
+  margin: 2px;
+  min-width: 8.5in;
+  max-width: 8.5in;
+  min-height: 11in;
+  scale: 0.75;
+  transform-origin: 0 0;
+  padding: 1in; /* Standard margins */
+  color: black;
+  background: white;
+  box-sizing: border-box;
+}
+
+@media print {
+  body {
+    margin: 0;
+    padding: 0;
+  }
+  @page {
+    size: letter; /* Sets paper size to 8.5in x 11in */
+    margin: 0; /* Removes default browser print margins */
+  }
+  .page {
+    margin: 0;
+    box-shadow: none;
+    page-break-after: always; /* Each div starts a new page */
+  }
+}
+
+h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
